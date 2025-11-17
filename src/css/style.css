@@ -1,0 +1,67 @@
+body{
+    margin: 0;
+    padding: 16px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+#app{
+    max-width: 640px;
+    margin: 0 auto;
+    background-color:rgb(151, 109, 190);
+    padding: 20px;
+}
+
+#form{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    input{
+        padding: 12px  16px;
+        width: 100%;
+        border: none;
+        border-radius: 8px;
+    }
+
+    button{
+        padding: 12px 16px;
+        border-radius: 8px;
+        border: none;
+        background-color:rgb(138, 184, 82);
+        transition: all 0.09s ease-in;
+
+        &:hover{
+        background-color:rgb(187, 234, 129);
+        cursor: pointer;
+        }
+    }
+}
+
+#tasks-list{
+    margin-top: 16px;
+    .tasks-list__item{
+        display: flex;
+        justify-content: space-between;
+        align-items:center;
+        gap: 16px;
+        margin-bottom: 8px;
+
+        label{
+            display: flex;
+            gap: 8px;
+
+        }
+        button{
+            padding: 4px 12px;
+            background: red;
+            color: #fff;
+            border:none;
+            border-radius: 8px;
+            cursor:pointer;
+        }
+    }
+}

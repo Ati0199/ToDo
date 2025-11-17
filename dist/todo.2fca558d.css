@@ -1,0 +1,2 @@
+body{margin:0;padding:16px}*{box-sizing:border-box}#app{background-color:#976dbe;max-width:640px;margin:0 auto;padding:20px}#form{align-items:center;gap:16px;display:flex;& input{border:none;border-radius:8px;width:100%;padding:12px 16px}& button{background-color:#8ab852;border:none;border-radius:8px;padding:12px 16px;transition:all 90ms ease-in;&:hover{cursor:pointer;background-color:#bbea81}}}
+/*# sourceMappingURL=todo.2fca558d.css.map */

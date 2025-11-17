@@ -1,0 +1,69 @@
+{
+  "tasks": [
+    {
+      "id": "b3f5261a-4916-4e15-acc0-aa2269e04396",
+      "task": "Learn JS",
+      "isCompleted": false
+    },
+    {
+      "id": "0d1427c1-5458-413f-acf2-f335d2b23a7b",
+      "task": "Learn React",
+      "isCompleted": false
+    },
+    {
+      "id": "a575d43a-99d1-474d-9b05-e9713544b39c",
+      "task": "Learn webpack",
+      "isCompleted": false
+    },
+    {
+      "id": "3f99a484-6197-451f-96c0-ee7b08ef4d58",
+      "task": "Learn css",
+      "isCompleted": false
+    },
+    {
+      "id": "520e592c-f52f-4215-8ce2-ab19e565a9cb",
+      "task": "Learn html",
+      "isCompleted": false
+    },
+    {
+      "id": "f94197a9-a3b1-4baf-bb9c-33076a663938",
+      "task": "Learn lessons",
+      "isCompleted": false
+    },
+    {
+      "id": "983c833d-57ce-45b9-a0cc-94fd0b225c6b",
+      "task": "1234",
+      "isCompleted": false
+    },
+    {
+      "id": "0838621a-34ae-414c-b6a3-0e30c72e3942",
+      "task": "qwerty1",
+      "isCompleted": false
+    },
+    {
+      "id": "9a177c63-3df3-489b-b413-f5162fe8f03e",
+      "task": "qwerty2",
+      "isCompleted": false
+    },
+    {
+      "id": "42beafea-d0b3-4bee-b171-d915e8439bc1",
+      "task": "qwerty3",
+      "isCompleted": false
+    },
+    {
+      "id": "5db64897-99a8-485e-80ab-3c7a7cccde8a",
+      "task": "qwerty4",
+      "isCompleted": false
+    },
+    {
+      "id": "2982a2ae-cac4-4c63-ac41-513ff87cf9df",
+      "task": "qwerty5",
+      "isCompleted": false
+    },
+    {
+      "id": "7a021d1c-52f8-4546-a249-749e155e98fc",
+      "task": "qwerty6",
+      "isCompleted": false
+    }
+  ]
+}
